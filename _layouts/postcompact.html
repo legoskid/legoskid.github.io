@@ -1,0 +1,36 @@
+---
+layout: default
+---
+
+<style>
+  html {
+    --text-font: Play !important;
+  --source-code-font: Source Code Pro !important;
+  --very-light-text-color: rgb(222, 222, 222) !important;
+  --light-text-color: rgb(89, 183, 255) !important;
+  --medium-text-color: #555 !important;
+  --main-text-color: #333 !important;
+  --highlight-text-color: #6cb4a0 !important;
+  --dark-text-color: #393e46 !important;
+  --link-color: rgb(50, 87, 209) !important;
+  --code-bg-color: rgb(245, 245, 245) !important;
+  background-color: #fff !important;
+  }
+  .github-corner {
+    display: none;
+  }
+</style>
+
+<section class="post">
+  {{ content }}
+</section>
+
+<script src="https://utteranc.es/client.js"
+        repo="legoskid/legoskid.github.io"
+        issue-term="pathname"
+        theme="github-dark-orange"
+        crossorigin="anonymous"
+        async>
+</script><!--{% if site.comments-enabled %}
+  {% include disqus.html %}
+{% endif %}-->
