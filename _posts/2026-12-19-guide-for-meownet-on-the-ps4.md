@@ -8,6 +8,9 @@ Here is a guide for setting up MeowNet on the PS4.
 #### Disclaimer
 This is unofficial, MeowNet does not have an official PS4 build. We do some shenanigans here and I have abstracted that so bad people can't abuse it
 ## Step 0. Requirements
+Difficulty: <font color="lime">Easy</font> (just need to follow instructions and retain information)
+
+Time: 10-20 minutes
 * You actually play MeowNet and not some other revival
 * Jailbroken **PS4** is required<br/><small>I don't have a PS5 so I don't have an etaHEN plugin for it (if i'm wrong then go ahead)</small>
 * US Rec Room is on the PS4.
