@@ -37,7 +37,7 @@ This token is linked to your IP address.
 ## Step 3. Get the plugin
 1. [Click to download the plugin (meowps4.prx)](/assets/meowps4.prx)
 2. Transfer meowps4.prx into `/data/GoldHEN/plugins` on your PS4.
-3. On the top of the page, press the button that says "Download personalized config.ini"
+3. On the top of the page, press the button that says *"Download personalized config.ini"*
 4. Make a folder in `/data` on your PS4, and name it `meowps4`. Transfer the config.ini into that folder.
 ## Step 4. Verify it works!
 1. Open Rec Room on your PS4.
