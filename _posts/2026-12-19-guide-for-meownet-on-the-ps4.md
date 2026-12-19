@@ -15,10 +15,12 @@ Time: 10-20 minutes
 * Jailbroken **PS4** is required<br/><small>I don't have a PS5 so I don't have an etaHEN plugin for it (if i'm wrong then go ahead)</small>
 * US Rec Room is on the PS4.
 * Your PS4 and computer are on the same network, therefore you have the same IP address.
+
 ## Step 1. Downgrade Rec Room
 1. [Click to download the pkg for Rec Room v5.17](http://gs2.ww.prod.dl.playstation.net/gs2/ppkgo/prod/CUSA08481_00/464/f_3bce993f5e1491e3fc608d7882216a24379ce20012b8f2bd6769d691fae9df36/f/UP2662-CUSA08481_00-RECROOM000000001-A0517-V0100.pkg)
 2. Transfer the pkg to your PS4 (Either via FTP or a USB drive)
 3. Go to your PS4 and go to GoldHEN Settings > Debug Settings > Package Installer and install the pkg.
+
 ## Step 2. Generate token
 MeowNet doesn't have PS4 login, we have to make one.
 #### Important
@@ -30,6 +32,7 @@ This token is linked to your IP address.
 3. If you do not have Rec Room in your Steam library, open `steam_appid.txt` and change the number to `480`. Otherwise, leave it as is.
 4. Open `Radium.DataExporter.Client.exe`
 5. Select your account with your arrow keys and press enter.
+
 ## Step 3. Get the plugin
 1. [Click to download the plugin (meowps4.prx)](/assets/meowps4.prx)
 2. Transfer meowps4.prx into `/data/GoldHEN/plugins` on your PS4.
@@ -41,11 +44,13 @@ This token is linked to your IP address.
 3. Hopefully, you login!
 * If you get a "An error occurred" error, you have to regenerate your token, see the section below.
 * If you get a "Failed to connect to RecNet (error code: summer)" error, make sure you got the plugin.
+
 ## Regenerate your token
 This is quite simple.
 1. Simply open `Radium.DataExporter.Client.exe` again.
 2. Select your account once more.
 3. Try to login on your PS4.
+
 ## Disadvantages
 * You cannot join any Rec Room Studio rooms due to missing assetbundles. Unfortunately, since as of 12/19 the RecCenter is a RRS room, you can't go there. This also means you can't play Showdown, MakeItToMidnight, or MyLittleMonsters.
 * HUGE lag spikes, sometimes.
