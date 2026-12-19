@@ -39,6 +39,7 @@ This token is linked to your IP address.
 2. Transfer meowps4.prx into `/data/GoldHEN/plugins` on your PS4.
 3. On the top of the page, press the button that says *"Download personalized config.ini"*
 4. Make a folder in `/data` on your PS4, and name it `meowps4`. Transfer the config.ini into that folder.
+
 ## Step 4. Verify it works!
 1. Open Rec Room on your PS4.
 2. If you get any "Added to \[Downloads\]" notifications, open your Notifications menu to delete the update.
@@ -47,6 +48,8 @@ This token is linked to your IP address.
 * If you get a "Failed to connect to RecNet (error code: summer)" error, make sure you got the plugin.
 
 ## Regenerate your token
+**Regenerate your token, to fix the "An error occurred" error.**
+
 This is quite simple.
 1. Simply open `Radium.DataExporter.Client.exe` again.
 2. Select your account once more.
