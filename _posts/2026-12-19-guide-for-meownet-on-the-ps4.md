@@ -13,6 +13,7 @@ Difficulty: <font color="lime">Easy</font> (just need to follow instructions and
 
 Time: 10-20 minutes
 * You actually play MeowNet and not some other revival
+* You should be logged into *a Steam account* linked to a MeowNet account.
 * Jailbroken **PS4** is required<br/><small>I don't have a PS5 so I don't have an etaHEN plugin for it (if i'm wrong then go ahead)</small>
 * US Rec Room is on the PS4.
 * Your PS4 and computer are on the same network, therefore you have the same IP address.
