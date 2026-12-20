@@ -46,7 +46,7 @@ This token is linked to your IP address.
 2. If you get any "Added to \[Downloads\]" notifications, open your Notifications menu to delete the update.
 3. Hopefully, you login!
 * If you get a "An error occurred" error, you have to regenerate your token, see the section below.
-* If you get a "Failed to connect to RecNet (error code: summer)" error, make sure you got the plugin.
+* If you get a "Failed to connect to RecNet (error code: summer)" error, make sure you got the plugin. Also make sure Rec Room hasn't updated, if it did, follow Step 1 again to downgrade Rec Room.
 
 ## Regenerate your token
 **Regenerate your token, to fix the "An error occurred" error.**
