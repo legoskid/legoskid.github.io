@@ -67,3 +67,5 @@ This is quite simple.
 ## Disadvantages
 * You cannot join any Rec Room Studio rooms due to missing assetbundles. Unfortunately, since as of 12/19 the RecCenter is a RRS room, you can't go there. This also means you can't play Showdown, MakeItToMidnight, or MyLittleMonsters.
 * HUGE lag spikes, sometimes.
+
+## Talk here ⬇ (or maybe ask for help)
