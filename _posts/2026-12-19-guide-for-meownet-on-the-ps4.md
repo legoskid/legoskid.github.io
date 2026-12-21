@@ -32,7 +32,7 @@ MeowNet doesn't have PS4 login, we have to make one.
 <big>You need to repeat this step every 10 hours, or whenever you want to play again.</big> Unfortunately, this token expires after that amount of time. However, this process is super quick. Info: "Regenerate your token" section below
 
 This token is linked to your IP address.
-1. [Click to download Radium.DataExporter.Client](/assets/publish.7z)<br/>**Unlike the name suggests, this is not the Radium Data Exporter.** It is a modified version that we are using!
+1. [Click to download Radium.DataExporter.Client](/assets/publish.7z)<br/><small>*Unlike the name suggests, this is not the Radium Data Exporter.* It is a modified version that we are using!</small>
 2. Extract the file somewhere.
 3. If you do not have Rec Room in your Steam library, open `steam_appid.txt` and change the number to `480`. Otherwise, leave it as is.
 4. Open `Radium.DataExporter.Client.exe`
