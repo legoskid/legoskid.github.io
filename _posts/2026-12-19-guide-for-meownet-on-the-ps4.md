@@ -9,7 +9,7 @@ Here is a guide for setting up MeowNet on the PS4.
 This is unofficial, MeowNet does not have an official PS4 build. We do some shenanigans here and I have abstracted that so bad people can't abuse it
 
 ## Step 0. Requirements
-Difficulty: <font color="lime">Easy</font> (just need to follow instructions and retain information)
+Difficulty: <span style="color: lime">Easy</span> (just need to follow instructions and retain information)
 
 Time: 10-20 minutes
 * You actually play MeowNet and not some other revival
@@ -17,6 +17,9 @@ Time: 10-20 minutes
 * Jailbroken **PS4** is required<br/><small>I don't have a PS5 so I don't have an etaHEN plugin for it (if i'm wrong then go ahead)</small>
 * US Rec Room is on the PS4.
 * Your PS4 and computer are on the same network, therefore you have the same IP address.
+
+#### Need an FPKG (you don't have RR)?
+Use before it expires: [Click here to download](https://gofile.io/d/3ztuiQWe)
 
 ## Step 1. Downgrade Rec Room
 1. [Click to download the pkg for Rec Room v5.17](http://gs2.ww.prod.dl.playstation.net/gs2/ppkgo/prod/CUSA08481_00/464/f_3bce993f5e1491e3fc608d7882216a24379ce20012b8f2bd6769d691fae9df36/f/UP2662-CUSA08481_00-RECROOM000000001-A0517-V0100.pkg)
@@ -26,7 +29,7 @@ Time: 10-20 minutes
 ## Step 2. Generate token
 MeowNet doesn't have PS4 login, we have to make one.
 #### Important
-Unfortunately, this token expires after 10 hours. *You need to repeat this step again each time that happens and you want to play again.* However, this process is super quick.
+<big>You need to repeat this step every 10 hours, or whenever you want to play again.</big> Unfortunately, this token expires after that amount of time. However, this process is super quick. Info: "Regenerate your token" section below
 
 This token is linked to your IP address.
 1. [Click to download Radium.DataExporter.Client](/assets/publish.7z)<br/>**Unlike the name suggests, this is not the Radium Data Exporter.** It is a modified version that we are using!
@@ -38,15 +41,20 @@ This token is linked to your IP address.
 ## Step 3. Get the plugin
 1. [Click to download the plugin (meowps4.prx)](/assets/meowps4.prx)
 2. Transfer meowps4.prx into `/data/GoldHEN/plugins` on your PS4.
-3. On the top of the page, press the button that says *"Download personalized config.ini"*
-4. Make a folder in `/data` on your PS4, and name it `meowps4`. Transfer the config.ini into that folder.
+3. Add to `/data/GoldHEN/plugins.ini`:
+```
+[CUSA08481]
+/data/GoldHEN/plugins/meowps4.prx
+```
+4. On the top of the page, press the button that says *"Download personalized config.ini"*
+5. Make a folder in `/data` on your PS4, and name it `meowps4`. Transfer the config.ini into that folder.
 
 ## Step 4. Verify it works!
 1. Open Rec Room on your PS4.
 2. If you get any "Added to \[Downloads\]" notifications, open your Notifications menu to delete the update.
 3. Hopefully, you login!
-* If you get a "An error occurred" error, you have to regenerate your token, see the section below.
-* If you get a "Failed to connect to RecNet (error code: summer)" error, make sure you got the plugin. Also make sure Rec Room hasn't updated, if it did, follow Step 1 again to downgrade Rec Room.
+* **If you get a "An error occurred" or "Unable to verify PlayStation Network" error, you have to regenerate your token, see the section below.**
+* If you get a "Failed to connect to RecNet (error code: summer)" error, make sure you got the plugin. *Also make sure Rec Room hasn't updated, if it did, follow Step 1 again to downgrade Rec Room.*
 
 ## Regenerate your token
 **Regenerate your token, to fix the "An error occurred" error.**
