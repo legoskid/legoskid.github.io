@@ -11,7 +11,7 @@ This is unofficial, MeowNet does not have an official PS4 build. We do some shen
 ## Step 0. Requirements
 Difficulty: <span style="color: lime">Easy</span> (just need to follow instructions and retain information)
 
-Time: 10-20 minutes
+Time: 10-20 minutes, 16 steps in total
 * You actually play MeowNet and not some other revival
 * You should be logged into *a Steam account* linked to a MeowNet account.
 * Jailbroken **PS4** is required<br/><small>I don't have a PS5 so I don't have an etaHEN plugin for it (if i'm wrong then go ahead)</small>
