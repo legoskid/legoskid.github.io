@@ -46,7 +46,7 @@ This token is linked to your IP address.
 [CUSA08481]
 /data/GoldHEN/plugins/meowps4.prx
 ```
-4. On the top of the page, press the button that says *"Download personalized config.ini"*
+4. On the top of the page, press the button that says *"Download personalized config.ini"* (refresh the page if you don't see it)
 5. Make a folder in `/data` on your PS4, and name it `meowps4`. Transfer the config.ini into that folder.
 
 ## Step 4. Verify it works!
