@@ -27,8 +27,8 @@ Use before it expires: [Click here to download](https://gofile.io/d/3ztuiQWe)
 
 ## Step 1. Downgrade Rec Room
 1. [Click to download the pkg for Rec Room v5.17](http://gs2.ww.prod.dl.playstation.net/gs2/ppkgo/prod/CUSA08481_00/464/f_3bce993f5e1491e3fc608d7882216a24379ce20012b8f2bd6769d691fae9df36/f/UP2662-CUSA08481_00-RECROOM000000001-A0517-V0100.pkg)
-2. Make sure your FTP server is on. If it's not, go to GoldHEN Settings > Server Settings > Enable FTP Server
-3. Transfer the pkg to your PS4 (Either via FTP or a USB drive)
+2. Make sure your FTP server is on, I assume you will be using FTP. If it's not, go to GoldHEN Settings > Server Settings > Enable FTP Server
+3. Transfer the pkg to your PS4.
 4. Go to your PS4 and go to GoldHEN Settings > Debug Settings > Package Installer and install the pkg.
 
 ## Step 2. Generate token
