@@ -77,3 +77,4 @@ This is quite simple.
 * HUGE lag spikes, sometimes.
 
 ## Talk here ⬇ (or maybe ask for help)
+ios next???? But give me like 2 weeks oaml
